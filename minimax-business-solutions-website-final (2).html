@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Minimax Business Solutions Co. provides accounting, tax, bookkeeping, business registration and compliance support in the Philippines.">
+<title>Minimax Business Solutions Co. | Accounting & Business Solutions</title>
+<style>
+:root{--navy:#10264f;--navy2:#17396d;--gold:#c7a451;--ink:#182338;--muted:#657087;--paper:#fbfaf7;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#fffF;border-bottom:1px solid #e9e5dc;backdrop-filter:blur(12px)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy);letter-spacing:.02em}
+.logo-img{width:150px;height:auto;max-height:62px;object-fit:contain;display:block}
+.other-services{border-color:#dce8e2}.other-services .icon{background:#e8f4ef;color:#087e5b}
+.brand small{display:block;font-size:10px;letter-spacing:.15em;color:var(--muted);font-weight:700}
+nav{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:700;color:#39465c}
+nav a:hover{color:#a17d2e}.nav-cta,.btn{background:var(--gold);color:#17294a;padding:12px 19px;border-radius:4px;font-weight:800;display:inline-block}
+.hero{background:linear-gradient(115deg,rgba(9,28,64,.97),rgba(18,49,91,.92)),radial-gradient(circle at 80% 20%,#31517c,transparent 40%);color:#fff;padding:100px 0 92px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #d6b86666;transform:rotate(45deg);right:-90px;top:10px;box-shadow:0 0 0 22px #d6b86610,0 0 0 48px #d6b86608}
+.hero-inner{position:relative;z-index:1;max-width:720px}.eyebrow{color:#e1c77f;font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:12px}
+h1{font:700 clamp(40px,6vw,68px)/1.08 Georgia,serif;margin:18px 0;color:#fff}
+h1 span{color:#e2c36f}.hero p{font-size:18px;color:#e3e9f2;max-width:650px;margin:0 0 28px}
+.hero .sub{font-size:13px;color:#d4bd7c;letter-spacing:.1em;text-transform:uppercase;margin-top:28px}
+section{padding:78px 0}.section-head{max-width:700px;margin-bottom:34px}.kicker{font-size:11px;letter-spacing:.2em;color:#a17d2e;font-weight:800;text-transform:uppercase}
+h2{font:700 clamp(30px,4vw,42px)/1.2 Georgia,serif;color:var(--navy);margin:8px 0 14px}
+.lead{font-size:17px;color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+.about-panel{background:var(--navy);color:#fff;padding:34px;border-left:5px solid var(--gold);box-shadow:14px 14px 0 #e9dfc7}
+.about-panel h3{font:700 25px Georgia,serif;margin:0 0 12px;color:#e6ca7d}.about-panel p{color:#e4e9f1;margin:0}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.value{background:#fff;padding:22px;border:1px solid #eee8dc;border-radius:7px}.value strong{display:block;color:var(--navy);margin-bottom:5px}.value p{margin:0;color:var(--muted);font-size:14px}
+.services{background:#f1eee7}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{background:#fff;padding:30px;border-radius:8px;border:1px solid #e9e2d5;box-shadow:0 8px 25px #14264a0a}
+.card-top{display:flex;align-items:center;gap:14px;margin-bottom:16px}.icon{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#f6f0df;color:#9a762c;font-size:22px}
+.card h3{font:700 22px Georgia,serif;color:var(--navy);margin:0}.card ul{padding-left:20px;margin:0;color:#526078}.card li{padding:5px 0}
+.card li::marker{color:var(--gold)}
+.why{background:#fff}.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.why-item{padding:20px 17px;border-top:3px solid var(--gold);background:var(--paper)}.why-item h3{font-size:16px;color:var(--navy);margin:0 0 8px}.why-item p{font-size:14px;color:var(--muted);margin:0}
+.contact{background:var(--navy);color:#fff}.contact h2{color:#fff}.contact .lead{color:#d7dfeb}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.contact-box{background:#fff;color:var(--ink);padding:28px;border-radius:7px}.contact-box p{margin:8px 0}.contact-box strong{color:var(--navy)}
+.contact a:not(.btn){color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+footer{background:#091a38;color:#cbd3e0;padding:24px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.note{font-size:12px;color:#9aa7bb;margin-top:16px}
+@media(max-width:760px){nav{display:none}.hero{padding:75px 0}.about-grid,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.values{grid-template-columns:1fr}.why-grid{grid-template-columns:repeat(2,1fr)}section{padding:58px 0}}
+@media(max-width:430px){.why-grid{grid-template-columns:1fr}.logo-img{width:126px;max-height:54px}.nav-cta{padding:9px 12px;font-size:12px}.agency-name{min-width:145px;font-size:19px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home" aria-label="Minimax Business Solutions Co. home"><img class="logo-img" src="data:image/webp;base64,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" alt="Minimax logo"></a>
+<nav><a href="#about">About</a><a href="#services">Services</a><a href="#why">Why Minimax</a><a href="#contact">Contact</a></nav>
+<a class="nav-cta" href="#contact">LET'S TALK</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-inner">
+<div class="eyebrow">Your trusted business partner</div>
+<h1>Minimax<br><span>Business Solutions Co.</span></h1>
+<p>Accounting, tax, bookkeeping, and business compliance solutions that make running your business simpler.</p>
+<a class="btn" href="#contact">GET IN TOUCH&nbsp; →</a>
+<div class="sub">Minimum Effort, Maximum Effect</div>
+</div></div></section>
+
+<section id="about"><div class="wrap">
+<div class="about-grid"><div><div class="kicker">About Minimax</div><h2>More time for what matters most.</h2>
+<p class="lead">At <strong>Minimax Business Solutions Co.</strong>, we provide comprehensive business outsourcing solutions and professional accounting services designed to simplify your operations, streamline financial management, and support compliance with government regulations.</p>
+<p class="lead" style="margin-top:16px">We take care of the paperwork, bookkeeping, tax filing, financial reporting, and documentation requirements so you can spend less time managing administrative tasks and more time focusing on growing your business.</p>
+</div><div class="about-panel"><h3>Built on service. Driven by trust.</h3><p>Established in 2016, Minimax provides tax accounting, business registration and documentation, and business consultation services. We believe lasting success is built through professional service, teamwork, and strong client relationships.</p></div></div>
+<div class="values"><div class="value"><strong>Our Mission</strong><p>To guide clients toward their business and financial goals through timely, quality, and professional service.</p></div><div class="value"><strong>Our Vision</strong><p>To be a sought-after accounting and business advisory firm recognized for diligence and excellence.</p></div><div class="value"><strong>Our Approach</strong><p>We build relationships, work as a team, and make complex business requirements easier to manage.</p></div></div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap"><div class="section-head"><div class="kicker">What we do</div><h2>Business support, all in one place.</h2><p class="lead">Practical services to help you manage your accounting responsibilities and business documentation.</p></div>
+<div class="cards">
+<div class="card"><div class="card-top"><div class="icon">▤</div><h3>Government & Business Compliance</h3></div><ul>
+<li>Business permits and renewals</li><li>BIR registration and compliance</li><li>DTI business name registration</li><li>SEC company registration</li><li>SSS, PhilHealth, and Pag-IBIG employer registration</li><li>Business documentation and certification assistance</li>
+</ul></div>
+<div class="card"><div class="card-top"><div class="icon">₱</div><h3>Tax & Accounting Services</h3></div><ul>
+<li>Monthly, quarterly, and annual BIR return preparation and filing</li><li>Income tax return preparation</li><li>Annual and interim financial statements</li><li>Bookkeeping and recording of financial transactions</li><li>Tax computation and compliance assistance</li><li>Books of accounts updating and maintenance</li>
+</ul></div>
+<div class="card"><div class="card-top"><div class="icon">◇</div><h3>Business Consultation</h3></div><p class="lead" style="font-size:15px">Guidance and practical assistance for business documentation, tax accounting concerns, and general business requirements.</p></div>
+<div class="card"><div class="card-top"><div class="icon">✓</div><h3>Documentation Support</h3></div><p class="lead" style="font-size:15px">Support in organizing and processing business documents and regulatory requirements, helping you stay prepared and organized.</p></div>
+<div class="card other-services"><div class="card-top"><div class="icon">＋</div><h3>Other Services</h3></div><ul>
+<li>PCAB license assistance</li><li>Tax clearance assistance</li><li>PhilGEPS registration</li><li>ORUS account assistance</li>
+</ul></div>
+</div></div></section>
+
+<section class="why" id="why"><div class="wrap"><div class="section-head"><div class="kicker">Why choose us</div><h2>Less paperwork. More peace of mind.</h2><p class="lead">We aim to make your business responsibilities easier through dependable support and a client-focused approach.</p></div>
+<div class="why-grid"><div class="why-item"><h3>Reliable Support</h3><p>Professional assistance for your accounting and documentation needs.</p></div><div class="why-item"><h3>Convenient Outsourcing</h3><p>One partner for multiple business support requirements.</p></div><div class="why-item"><h3>Client-Focused</h3><p>Services shaped around your business needs and goals.</p></div><div class="why-item"><h3>Compliance-Minded</h3><p>Support to help you stay organized with required filings and documents.</p></div></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="contact-grid"><div><div class="kicker">Let's get started</div><h2>Ready to make business simpler?</h2><p class="lead">Talk to our team about your accounting, tax filing, bookkeeping, or business registration needs.</p><p style="margin-top:28px"><a class="btn" href="mailto:minimax.office@gmail.com?subject=Minimax%20Business%20Inquiry">SEND US AN EMAIL&nbsp; →</a></p></div>
+<div class="contact-box"><h3 style="font:700 24px Georgia,serif;color:#10264f;margin-top:0">Contact Minimax</h3>
+<p><strong>Email:</strong> <a href="mailto:minimax.office@gmail.com">minimax.office@gmail.com</a></p>
+<p><strong>Mobile:</strong> <a href="tel:+63912675375">09126755375</a></p>
+<p><strong>Office:</strong> D&amp;J Building, Blk 2 Lot 4 Ambassador Neri Avenue, Blue Mountains, Brgy. Sta. Cruz, Antipolo City</p>
+<p class="note">Please confirm the office address before publishing; this detail is taken from the company profile provided and may need updating.</p>
+</div></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year">2026</span> Minimax Business Solutions Co. All rights reserved.</span><span>Minimum Effort. Maximum Effect.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
